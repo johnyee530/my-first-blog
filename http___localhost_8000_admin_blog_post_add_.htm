@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width"><title>http://localhost:8000/admin/blog/post/add/</title><link rel="stylesheet" type="text/css" href="resource://content-accessible/viewsource.css"></head><body id="viewsource" style="tab-size: 4"><span id="line1"><span></span><span class="doctype">&lt;!DOCTYPE html&gt;</span><span>
+</span></span><span id="line2"><span>
+</span></span><span id="line3"><span></span><span>&lt;<span class="start-tag">html</span> <span class="attribute-name">lang</span>="<a class="attribute-value">en</a>" <span class="attribute-name">dir</span>="<a class="attribute-value">ltr</a>"&gt;</span><span>
+</span></span><span id="line4"><span></span><span>&lt;<span class="start-tag">head</span>&gt;</span><span>
+</span></span><span id="line5"><span></span><span>&lt;<span class="start-tag">title</span>&gt;</span><span>Add post | Django site admin</span><span>&lt;/<span class="end-tag">title</span>&gt;</span><span>
+</span></span><span id="line6"><span></span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">stylesheet</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/css/base.css">/static/admin/css/base.css</a>"&gt;</span><span>
+</span></span><span id="line7"><span>
+</span></span><span id="line8"><span>  </span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">stylesheet</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/css/dark_mode.css">/static/admin/css/dark_mode.css</a>"&gt;</span><span>
+</span></span><span id="line9"><span>  </span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/theme.js">/static/admin/js/theme.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line10"><span>
+</span></span><span id="line11"><span>
+</span></span><span id="line12"><span>  </span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">stylesheet</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/css/nav_sidebar.css">/static/admin/css/nav_sidebar.css</a>"&gt;</span><span>
+</span></span><span id="line13"><span>  </span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/nav_sidebar.js">/static/admin/js/nav_sidebar.js</a>" <span class="attribute-name">defer</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line14"><span>
+</span></span><span id="line15"><span></span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">stylesheet</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/css/forms.css">/static/admin/css/forms.css</a>"&gt;</span><span>
+</span></span><span id="line16"><span>
+</span></span><span id="line17"><span>
+</span></span><span id="line18"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/jsi18n/">/admin/jsi18n/</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line19"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/vendor/jquery/jquery.js">/static/admin/js/vendor/jquery/jquery.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line20"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/calendar.js">/static/admin/js/calendar.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line21"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/jquery.init.js">/static/admin/js/jquery.init.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line22"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/admin/DateTimeShortcuts.js">/static/admin/js/admin/DateTimeShortcuts.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line23"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/core.js">/static/admin/js/core.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line24"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/admin/RelatedObjectLookups.js">/static/admin/js/admin/RelatedObjectLookups.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line25"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/actions.js">/static/admin/js/actions.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line26"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/urlify.js">/static/admin/js/urlify.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line27"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/prepopulate.js">/static/admin/js/prepopulate.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line28"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/vendor/xregexp/xregexp.js">/static/admin/js/vendor/xregexp/xregexp.js</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line29"><span>
+</span></span><span id="line30"><span>
+</span></span><span id="line31"><span>    </span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">viewport</a>" <span class="attribute-name">content</span>="<a class="attribute-value">width=device-width, initial-scale=1.0</a>"&gt;</span><span>
+</span></span><span id="line32"><span>    </span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">stylesheet</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/css/responsive.css">/static/admin/css/responsive.css</a>"&gt;</span><span>
+</span></span><span id="line33"><span>    
+</span></span><span id="line34"><span>
+</span></span><span id="line35"><span></span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">robots</a>" <span class="attribute-name">content</span>="<a class="attribute-value">NONE,NOARCHIVE</a>"&gt;</span><span>
+</span></span><span id="line36"><span></span><span>&lt;/<span class="end-tag">head</span>&gt;</span><span>
+</span></span><span id="line37"><span>
+</span></span><span id="line38"><span></span><span>&lt;<span class="start-tag">body</span> <span class="attribute-name">class</span>="<a class="attribute-value"> app-blog model-post change-form</a>"
+</span></span><span id="line39"><span>  <span class="attribute-name">data-admin-utc-offset</span>="<a class="attribute-value">28800</a>"&gt;</span><span>
+</span></span><span id="line40"><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/add/#content-start">#content-start</a>" <span class="attribute-name">class</span>="<a class="attribute-value">skip-to-content-link</a>"&gt;</span><span>Skip to main content</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line41"><span></span><span class="comment">&lt;!-- Container --&gt;</span><span>
+</span></span><span id="line42"><span></span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">container</a>"&gt;</span><span>
+</span></span><span id="line43"><span>
+</span></span><span id="line44"><span>    
+</span></span><span id="line45"><span>    </span><span class="comment">&lt;!-- Header --&gt;</span><span>
+</span></span><span id="line46"><span>    
+</span></span><span id="line47"><span>      </span><span>&lt;<span class="start-tag">header</span> <span class="attribute-name">id</span>="<a class="attribute-value">header</a>"&gt;</span><span>
+</span></span><span id="line48"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">branding</a>"&gt;</span><span>
+</span></span><span id="line49"><span>        
+</span></span><span id="line50"><span></span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">site-name</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/">/admin/</a>"&gt;</span><span>Django administration</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line51"><span>
+</span></span><span id="line52"><span>
+</span></span><span id="line53"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line54"><span>        
+</span></span><span id="line55"><span>        
+</span></span><span id="line56"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">user-tools</a>"&gt;</span><span>
+</span></span><span id="line57"><span>            
+</span></span><span id="line58"><span>                Welcome,
+</span></span><span id="line59"><span>                </span><span>&lt;<span class="start-tag">strong</span>&gt;</span><span>admin</span><span>&lt;/<span class="end-tag">strong</span>&gt;</span><span>.
+</span></span><span id="line60"><span>            
+</span></span><span id="line61"><span>            
+</span></span><span id="line62"><span>                
+</span></span><span id="line63"><span>                    </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/">/</a>"&gt;</span><span>View site</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span> /
+</span></span><span id="line64"><span>                
+</span></span><span id="line65"><span>                
+</span></span><span id="line66"><span>                    
+</span></span><span id="line67"><span>                    
+</span></span><span id="line68"><span>                
+</span></span><span id="line69"><span>                
+</span></span><span id="line70"><span>                </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/password_change/">/admin/password_change/</a>"&gt;</span><span>Change password</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span> /
+</span></span><span id="line71"><span>                
+</span></span><span id="line72"><span>                </span><span>&lt;<span class="start-tag">form</span> <span class="attribute-name">id</span>="<a class="attribute-value">logout-form</a>" <span class="attribute-name">method</span>="<a class="attribute-value">post</a>" <span class="attribute-name">action</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/logout/">/admin/logout/</a>"&gt;</span><span>
+</span></span><span id="line73"><span>                    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">hidden</a>" <span class="attribute-name">name</span>="<a class="attribute-value">csrfmiddlewaretoken</a>" <span class="attribute-name">value</span>="<a class="attribute-value">yOBUlzGwzFmpLCedq91r8yBjg3u7fSmV7tivUjw1loSWOqkFI6hpEwXOYBMRe5ud</a>"&gt;</span><span>
+</span></span><span id="line74"><span>                    </span><span>&lt;<span class="start-tag">button</span> <span class="attribute-name">type</span>="<a class="attribute-value">submit</a>"&gt;</span><span>Log out</span><span>&lt;/<span class="end-tag">button</span>&gt;</span><span>
+</span></span><span id="line75"><span>                </span><span>&lt;/<span class="end-tag">form</span>&gt;</span><span>
+</span></span><span id="line76"><span>                
+</span></span><span id="line77"><span></span><span>&lt;<span class="start-tag">button</span> <span class="attribute-name">class</span>="<a class="attribute-value">theme-toggle</a>"&gt;</span><span>
+</span></span><span id="line78"><span>  </span><span>&lt;<span class="start-tag">span</span> <span class="attribute-name">class</span>="<a class="attribute-value">visually-hidden theme-label-when-auto</a>"&gt;</span><span>Toggle theme (current theme: auto)</span><span>&lt;/<span class="end-tag">span</span>&gt;</span><span>
+</span></span><span id="line79"><span>  </span><span>&lt;<span class="start-tag">span</span> <span class="attribute-name">class</span>="<a class="attribute-value">visually-hidden theme-label-when-light</a>"&gt;</span><span>Toggle theme (current theme: light)</span><span>&lt;/<span class="end-tag">span</span>&gt;</span><span>
+</span></span><span id="line80"><span>  </span><span>&lt;<span class="start-tag">span</span> <span class="attribute-name">class</span>="<a class="attribute-value">visually-hidden theme-label-when-dark</a>"&gt;</span><span>Toggle theme (current theme: dark)</span><span>&lt;/<span class="end-tag">span</span>&gt;</span><span>
+</span></span><span id="line81"><span>  </span><span>&lt;<span class="start-tag">svg</span> <span class="attribute-name">aria-hidden</span>="<a class="attribute-value">true</a>" <span class="attribute-name">class</span>="<a class="attribute-value">theme-icon-when-auto</a>"&gt;</span><span>
+</span></span><span id="line82"><span>    </span><span>&lt;<span class="start-tag">use</span> <span class="attribute-name">xlink:href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/add/#icon-auto">#icon-auto</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line83"><span>  </span><span>&lt;/<span class="end-tag">svg</span>&gt;</span><span>
+</span></span><span id="line84"><span>  </span><span>&lt;<span class="start-tag">svg</span> <span class="attribute-name">aria-hidden</span>="<a class="attribute-value">true</a>" <span class="attribute-name">class</span>="<a class="attribute-value">theme-icon-when-dark</a>"&gt;</span><span>
+</span></span><span id="line85"><span>    </span><span>&lt;<span class="start-tag">use</span> <span class="attribute-name">xlink:href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/add/#icon-moon">#icon-moon</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line86"><span>  </span><span>&lt;/<span class="end-tag">svg</span>&gt;</span><span>
+</span></span><span id="line87"><span>  </span><span>&lt;<span class="start-tag">svg</span> <span class="attribute-name">aria-hidden</span>="<a class="attribute-value">true</a>" <span class="attribute-name">class</span>="<a class="attribute-value">theme-icon-when-light</a>"&gt;</span><span>
+</span></span><span id="line88"><span>    </span><span>&lt;<span class="start-tag">use</span> <span class="attribute-name">xlink:href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/add/#icon-sun">#icon-sun</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line89"><span>  </span><span>&lt;/<span class="end-tag">svg</span>&gt;</span><span>
+</span></span><span id="line90"><span></span><span>&lt;/<span class="end-tag">button</span>&gt;</span><span>
+</span></span><span id="line91"><span>
+</span></span><span id="line92"><span>            
+</span></span><span id="line93"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line94"><span>        
+</span></span><span id="line95"><span>        
+</span></span><span id="line96"><span>        
+</span></span><span id="line97"><span>      </span><span>&lt;/<span class="end-tag">header</span>&gt;</span><span>
+</span></span><span id="line98"><span>    
+</span></span><span id="line99"><span>    </span><span class="comment">&lt;!-- END Header --&gt;</span><span>
+</span></span><span id="line100"><span>    
+</span></span><span id="line101"><span>      </span><span>&lt;<span class="start-tag">nav</span> <span class="attribute-name">aria-label</span>="<a class="attribute-value">Breadcrumbs</a>"&gt;</span><span>
+</span></span><span id="line102"><span>        
+</span></span><span id="line103"><span></span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">breadcrumbs</a>"&gt;</span><span>
+</span></span><span id="line104"><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/">/admin/</a>"&gt;</span><span>Home</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line105"><span><span class="entity"><span>&amp;</span>rsaquo;</span> </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/">/admin/blog/</a>"&gt;</span><span>Blog</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line106"><span><span class="entity"><span>&amp;</span>rsaquo;</span> </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/">/admin/blog/post/</a>"&gt;</span><span>Posts</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line107"><span><span class="entity"><span>&amp;</span>rsaquo;</span> Add post
+</span></span><span id="line108"><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line109"><span>
+</span></span><span id="line110"><span>      </span><span>&lt;/<span class="end-tag">nav</span>&gt;</span><span>
+</span></span><span id="line111"><span>    
+</span></span><span id="line112"><span>    
+</span></span><span id="line113"><span>
+</span></span><span id="line114"><span>    </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">main</a>" <span class="attribute-name">id</span>="<a class="attribute-value">main</a>"&gt;</span><span>
+</span></span><span id="line115"><span>      
+</span></span><span id="line116"><span>        
+</span></span><span id="line117"><span>          
+</span></span><span id="line118"><span></span><span>&lt;<span class="start-tag">button</span> <span class="attribute-name">class</span>="<a class="attribute-value">sticky toggle-nav-sidebar</a>" <span class="attribute-name">id</span>="<a class="attribute-value">toggle-nav-sidebar</a>" <span class="attribute-name">aria-label</span>="<a class="attribute-value">Toggle navigation</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">button</span>&gt;</span><span>
+</span></span><span id="line119"><span></span><span>&lt;<span class="start-tag">nav</span> <span class="attribute-name">class</span>="<a class="attribute-value">sticky</a>" <span class="attribute-name">id</span>="<a class="attribute-value">nav-sidebar</a>" <span class="attribute-name">aria-label</span>="<a class="attribute-value">Sidebar</a>"&gt;</span><span>
+</span></span><span id="line120"><span>  </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">search</a>" <span class="attribute-name">id</span>="<a class="attribute-value">nav-filter</a>"
+</span></span><span id="line121"><span>         <span class="attribute-name">placeholder</span>="<a class="attribute-value">Start typing to filter…</a>"
+</span></span><span id="line122"><span>         <span class="attribute-name">aria-label</span>="<a class="attribute-value">Filter navigation items</a>"&gt;</span><span>
+</span></span><span id="line123"><span>  
+</span></span><span id="line124"><span>
+</span></span><span id="line125"><span>
+</span></span><span id="line126"><span>  
+</span></span><span id="line127"><span>    </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">app-auth module</a>"&gt;</span><span>
+</span></span><span id="line128"><span>      </span><span>&lt;<span class="start-tag">table</span>&gt;</span><span>
+</span></span><span id="line129"><span>        </span><span>&lt;<span class="start-tag">caption</span>&gt;</span><span>
+</span></span><span id="line130"><span>          </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/">/admin/auth/</a>" <span class="attribute-name">class</span>="<a class="attribute-value">section</a>" <span class="attribute-name">title</span>="<a class="attribute-value">Models in the Authentication and Authorization application</a>"&gt;</span><span>Authentication and Authorization</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line131"><span>        </span><span>&lt;/<span class="end-tag">caption</span>&gt;</span><span>
+</span></span><span id="line132"><span>        </span><span>&lt;<span class="start-tag">thead</span> <span class="attribute-name">class</span>="<a class="attribute-value">visually-hidden</a>"&gt;</span><span>
+</span></span><span id="line133"><span>          </span><span>&lt;<span class="start-tag">tr</span>&gt;</span><span>
+</span></span><span id="line134"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Model name</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line135"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Add link</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line136"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Change or view list link</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line137"><span>          </span><span>&lt;/<span class="end-tag">tr</span>&gt;</span><span>
+</span></span><span id="line138"><span>        </span><span>&lt;/<span class="end-tag">thead</span>&gt;</span><span>
+</span></span><span id="line139"><span>        
+</span></span><span id="line140"><span>          
+</span></span><span id="line141"><span>            </span><span>&lt;<span class="start-tag">tr</span> <span class="attribute-name">class</span>="<a class="attribute-value">model-group</a>"&gt;</span><span>
+</span></span><span id="line142"><span>              </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">row</a>" <span class="attribute-name">id</span>="<a class="attribute-value">auth-group</a>"&gt;</span><span>
+</span></span><span id="line143"><span>                
+</span></span><span id="line144"><span>                  </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/group/">/admin/auth/group/</a>"&gt;</span><span>Groups</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line145"><span>                
+</span></span><span id="line146"><span>              </span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line147"><span>
+</span></span><span id="line148"><span>              
+</span></span><span id="line149"><span>                </span><span>&lt;<span class="start-tag">td</span>&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/group/add/">/admin/auth/group/add/</a>" <span class="attribute-name">class</span>="<a class="attribute-value">addlink</a>" <span class="attribute-name">aria-describedby</span>="<a class="attribute-value">auth-group</a>"&gt;</span><span>Add</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">td</span>&gt;</span><span>
+</span></span><span id="line150"><span>              
+</span></span><span id="line151"><span>
+</span></span><span id="line152"><span>              
+</span></span><span id="line153"><span>            </span><span>&lt;/<span class="end-tag">tr</span>&gt;</span><span>
+</span></span><span id="line154"><span>          
+</span></span><span id="line155"><span>        
+</span></span><span id="line156"><span>          
+</span></span><span id="line157"><span>            </span><span>&lt;<span class="start-tag">tr</span> <span class="attribute-name">class</span>="<a class="attribute-value">model-user</a>"&gt;</span><span>
+</span></span><span id="line158"><span>              </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">row</a>" <span class="attribute-name">id</span>="<a class="attribute-value">auth-user</a>"&gt;</span><span>
+</span></span><span id="line159"><span>                
+</span></span><span id="line160"><span>                  </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/user/">/admin/auth/user/</a>"&gt;</span><span>Users</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line161"><span>                
+</span></span><span id="line162"><span>              </span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line163"><span>
+</span></span><span id="line164"><span>              
+</span></span><span id="line165"><span>                </span><span>&lt;<span class="start-tag">td</span>&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/user/add/">/admin/auth/user/add/</a>" <span class="attribute-name">class</span>="<a class="attribute-value">addlink</a>" <span class="attribute-name">aria-describedby</span>="<a class="attribute-value">auth-user</a>"&gt;</span><span>Add</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">td</span>&gt;</span><span>
+</span></span><span id="line166"><span>              
+</span></span><span id="line167"><span>
+</span></span><span id="line168"><span>              
+</span></span><span id="line169"><span>            </span><span>&lt;/<span class="end-tag">tr</span>&gt;</span><span>
+</span></span><span id="line170"><span>          
+</span></span><span id="line171"><span>        
+</span></span><span id="line172"><span>      </span><span>&lt;/<span class="end-tag">table</span>&gt;</span><span>
+</span></span><span id="line173"><span>    </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line174"><span>  
+</span></span><span id="line175"><span>    </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">app-blog module current-app</a>"&gt;</span><span>
+</span></span><span id="line176"><span>      </span><span>&lt;<span class="start-tag">table</span>&gt;</span><span>
+</span></span><span id="line177"><span>        </span><span>&lt;<span class="start-tag">caption</span>&gt;</span><span>
+</span></span><span id="line178"><span>          </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/">/admin/blog/</a>" <span class="attribute-name">class</span>="<a class="attribute-value">section</a>" <span class="attribute-name">title</span>="<a class="attribute-value">Models in the Blog application</a>"&gt;</span><span>Blog</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line179"><span>        </span><span>&lt;/<span class="end-tag">caption</span>&gt;</span><span>
+</span></span><span id="line180"><span>        </span><span>&lt;<span class="start-tag">thead</span> <span class="attribute-name">class</span>="<a class="attribute-value">visually-hidden</a>"&gt;</span><span>
+</span></span><span id="line181"><span>          </span><span>&lt;<span class="start-tag">tr</span>&gt;</span><span>
+</span></span><span id="line182"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Model name</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line183"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Add link</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line184"><span>            </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">col</a>"&gt;</span><span>Change or view list link</span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line185"><span>          </span><span>&lt;/<span class="end-tag">tr</span>&gt;</span><span>
+</span></span><span id="line186"><span>        </span><span>&lt;/<span class="end-tag">thead</span>&gt;</span><span>
+</span></span><span id="line187"><span>        
+</span></span><span id="line188"><span>          
+</span></span><span id="line189"><span>            </span><span>&lt;<span class="start-tag">tr</span> <span class="attribute-name">class</span>="<a class="attribute-value">model-post current-model</a>"&gt;</span><span>
+</span></span><span id="line190"><span>              </span><span>&lt;<span class="start-tag">th</span> <span class="attribute-name">scope</span>="<a class="attribute-value">row</a>" <span class="attribute-name">id</span>="<a class="attribute-value">blog-post</a>"&gt;</span><span>
+</span></span><span id="line191"><span>                
+</span></span><span id="line192"><span>                  </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/">/admin/blog/post/</a>" <span class="attribute-name">aria-current</span>="<a class="attribute-value">page</a>"&gt;</span><span>Posts</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line193"><span>                
+</span></span><span id="line194"><span>              </span><span>&lt;/<span class="end-tag">th</span>&gt;</span><span>
+</span></span><span id="line195"><span>
+</span></span><span id="line196"><span>              
+</span></span><span id="line197"><span>                </span><span>&lt;<span class="start-tag">td</span>&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/blog/post/add/">/admin/blog/post/add/</a>" <span class="attribute-name">class</span>="<a class="attribute-value">addlink</a>" <span class="attribute-name">aria-describedby</span>="<a class="attribute-value">blog-post</a>"&gt;</span><span>Add</span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">td</span>&gt;</span><span>
+</span></span><span id="line198"><span>              
+</span></span><span id="line199"><span>
+</span></span><span id="line200"><span>              
+</span></span><span id="line201"><span>            </span><span>&lt;/<span class="end-tag">tr</span>&gt;</span><span>
+</span></span><span id="line202"><span>          
+</span></span><span id="line203"><span>        
+</span></span><span id="line204"><span>      </span><span>&lt;/<span class="end-tag">table</span>&gt;</span><span>
+</span></span><span id="line205"><span>    </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line206"><span>  
+</span></span><span id="line207"><span>
+</span></span><span id="line208"><span>
+</span></span><span id="line209"><span></span><span>&lt;/<span class="end-tag">nav</span>&gt;</span><span>
+</span></span><span id="line210"><span>
+</span></span><span id="line211"><span>        
+</span></span><span id="line212"><span>      
+</span></span><span id="line213"><span>      </span><span>&lt;<span class="start-tag">main</span> <span class="attribute-name">id</span>="<a class="attribute-value">content-start</a>" <span class="attribute-name">class</span>="<a class="attribute-value">content</a>" <span class="attribute-name">tabindex</span>="<a class="attribute-value">-1</a>"&gt;</span><span>
+</span></span><span id="line214"><span>        
+</span></span><span id="line215"><span>          
+</span></span><span id="line216"><span>        
+</span></span><span id="line217"><span>        </span><span class="comment">&lt;!-- Content --&gt;</span><span>
+</span></span><span id="line218"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">content</a>" <span class="attribute-name">class</span>="<a class="attribute-value">colM</a>"&gt;</span><span>
+</span></span><span id="line219"><span>          
+</span></span><span id="line220"><span>          </span><span>&lt;<span class="start-tag">h1</span>&gt;</span><span>Add post</span><span>&lt;/<span class="end-tag">h1</span>&gt;</span><span>
+</span></span><span id="line221"><span>          
+</span></span><span id="line222"><span>          </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">id</span>="<a class="attribute-value">content-main</a>"&gt;</span><span>
+</span></span><span id="line223"><span>
+</span></span><span id="line224"><span>
+</span></span><span id="line225"><span>
+</span></span><span id="line226"><span></span><span>&lt;<span class="start-tag">form</span> <span class="attribute-name">method</span>="<a class="attribute-value">post</a>" <span class="attribute-name">id</span>="<a class="attribute-value">post_form</a>" <span class="attribute-name">novalidate</span>&gt;</span><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">hidden</a>" <span class="attribute-name">name</span>="<a class="attribute-value">csrfmiddlewaretoken</a>" <span class="attribute-name">value</span>="<a class="attribute-value">yOBUlzGwzFmpLCedq91r8yBjg3u7fSmV7tivUjw1loSWOqkFI6hpEwXOYBMRe5ud</a>"&gt;</span><span>
+</span></span><span id="line227"><span></span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line228"><span>
+</span></span><span id="line229"><span>
+</span></span><span id="line230"><span>
+</span></span><span id="line231"><span>
+</span></span><span id="line232"><span>
+</span></span><span id="line233"><span>
+</span></span><span id="line234"><span>
+</span></span><span id="line235"><span>  </span><span>&lt;<span class="start-tag">fieldset</span> <span class="attribute-name">class</span>="<a class="attribute-value">module aligned </a>"&gt;</span><span>
+</span></span><span id="line236"><span>    
+</span></span><span id="line237"><span>    
+</span></span><span id="line238"><span>    
+</span></span><span id="line239"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">form-row field-author</a>"&gt;</span><span>
+</span></span><span id="line240"><span>            
+</span></span><span id="line241"><span>            
+</span></span><span id="line242"><span>                </span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line243"><span>                    
+</span></span><span id="line244"><span>                        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">flex-container</a>"&gt;</span><span>
+</span></span><span id="line245"><span>                            
+</span></span><span id="line246"><span>                                </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">class</span>="<a class="attribute-value">required</a>" <span class="attribute-name">for</span>="<a class="attribute-value">id_author</a>"&gt;</span><span>Author:</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line247"><span>                                
+</span></span><span id="line248"><span>                                    </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">related-widget-wrapper</a>" <span class="attribute-name">data-model-ref</span>="<a class="attribute-value">user</a>"&gt;</span><span>
+</span></span><span id="line249"><span>    </span><span>&lt;<span class="start-tag">select</span> <span class="attribute-name">name</span>="<a class="attribute-value">author</a>" <span class="attribute-name">data-context</span>="<a class="attribute-value">available-source</a>" <span class="attribute-name">required</span> <span class="attribute-name">id</span>="<a class="attribute-value">id_author</a>"&gt;</span><span>
+</span></span><span id="line250"><span>  </span><span>&lt;<span class="start-tag">option</span> <span class="attribute-name">value</span>="<a class="attribute-value"></a>" <span class="attribute-name">selected</span>&gt;</span><span>---------</span><span>&lt;/<span class="end-tag">option</span>&gt;</span><span>
+</span></span><span id="line251"><span>
+</span></span><span id="line252"><span>  </span><span>&lt;<span class="start-tag">option</span> <span class="attribute-name">value</span>="<a class="attribute-value">1</a>"&gt;</span><span>admin</span><span>&lt;/<span class="end-tag">option</span>&gt;</span><span>
+</span></span><span id="line253"><span>
+</span></span><span id="line254"><span></span><span>&lt;/<span class="end-tag">select</span>&gt;</span><span>
+</span></span><span id="line255"><span>    
+</span></span><span id="line256"><span>        </span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">class</span>="<a class="attribute-value">related-widget-wrapper-link change-related</a>" <span class="attribute-name">id</span>="<a class="attribute-value">change_id_author</a>"
+</span></span><span id="line257"><span>            <span class="attribute-name">data-href-template</span>="<a class="attribute-value">/admin/auth/user/__fk__/change/?_to_field=id<span class="entity"><span>&amp;</span>amp;</span>_popup=1</a>"
+</span></span><span id="line258"><span>            <span class="attribute-name">data-popup</span>="<a class="attribute-value">yes</a>"
+</span></span><span id="line259"><span>            <span class="attribute-name">title</span>="<a class="attribute-value">Change selected user</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">img</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/img/icon-changelink.svg">/static/admin/img/icon-changelink.svg</a>" <span class="attribute-name">alt</span>="<a class="attribute-value"></a>" <span class="attribute-name">width</span>="<a class="attribute-value">24</a>" <span class="attribute-name">height</span>="<a class="attribute-value">24</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">class</span>="<a class="attribute-value">related-widget-wrapper-link add-related</a>" <span class="attribute-name">id</span>="<a class="attribute-value">add_id_author</a>"
+</span></span><span id="line260"><span>            <span class="attribute-name">data-popup</span>="<a class="attribute-value">yes</a>"
+</span></span><span id="line261"><span>            <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:http://localhost:8000/admin/auth/user/add/?_to_field=id&amp;_popup=1">/admin/auth/user/add/?_to_field=id<span class="entity"><span>&amp;</span>amp;</span>_popup=1</a>"
+</span></span><span id="line262"><span>            <span class="attribute-name">title</span>="<a class="attribute-value">Add another user</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">img</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/img/icon-addlink.svg">/static/admin/img/icon-addlink.svg</a>" <span class="attribute-name">alt</span>="<a class="attribute-value"></a>" <span class="attribute-name">width</span>="<a class="attribute-value">24</a>" <span class="attribute-name">height</span>="<a class="attribute-value">24</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span></span><span>&lt;<span class="start-tag">a</span> <span class="attribute-name">class</span>="<a class="attribute-value">related-widget-wrapper-link view-related</a>" <span class="attribute-name">id</span>="<a class="attribute-value">view_id_author</a>"
+</span></span><span id="line263"><span>             <span class="attribute-name">data-href-template</span>="<a class="attribute-value">/admin/auth/user/__fk__/change/?_to_field=id</a>"
+</span></span><span id="line264"><span>             <span class="attribute-name">title</span>="<a class="attribute-value">View selected user</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">img</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/img/icon-viewlink.svg">/static/admin/img/icon-viewlink.svg</a>" <span class="attribute-name">alt</span>="<a class="attribute-value"></a>" <span class="attribute-name">width</span>="<a class="attribute-value">24</a>" <span class="attribute-name">height</span>="<a class="attribute-value">24</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">a</span>&gt;</span><span>
+</span></span><span id="line265"><span>    
+</span></span><span id="line266"><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line267"><span>                                
+</span></span><span id="line268"><span>                            
+</span></span><span id="line269"><span>                        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line270"><span>                    
+</span></span><span id="line271"><span>                </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line272"><span>            
+</span></span><span id="line273"><span>            
+</span></span><span id="line274"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line275"><span>    
+</span></span><span id="line276"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">form-row field-title</a>"&gt;</span><span>
+</span></span><span id="line277"><span>            
+</span></span><span id="line278"><span>            
+</span></span><span id="line279"><span>                </span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line280"><span>                    
+</span></span><span id="line281"><span>                        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">flex-container</a>"&gt;</span><span>
+</span></span><span id="line282"><span>                            
+</span></span><span id="line283"><span>                                </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">class</span>="<a class="attribute-value">required</a>" <span class="attribute-name">for</span>="<a class="attribute-value">id_title</a>"&gt;</span><span>Title:</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line284"><span>                                
+</span></span><span id="line285"><span>                                    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">name</span>="<a class="attribute-value">title</a>" <span class="attribute-name">class</span>="<a class="attribute-value">vTextField</a>" <span class="attribute-name">maxlength</span>="<a class="attribute-value">200</a>" <span class="attribute-name">required</span> <span class="attribute-name">id</span>="<a class="attribute-value">id_title</a>"&gt;</span><span>
+</span></span><span id="line286"><span>                                
+</span></span><span id="line287"><span>                            
+</span></span><span id="line288"><span>                        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line289"><span>                    
+</span></span><span id="line290"><span>                </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line291"><span>            
+</span></span><span id="line292"><span>            
+</span></span><span id="line293"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line294"><span>    
+</span></span><span id="line295"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">form-row field-created_date</a>"&gt;</span><span>
+</span></span><span id="line296"><span>            
+</span></span><span id="line297"><span>            
+</span></span><span id="line298"><span>                </span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line299"><span>                    
+</span></span><span id="line300"><span>                        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">flex-container</a>"&gt;</span><span>
+</span></span><span id="line301"><span>                            
+</span></span><span id="line302"><span>                                </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">class</span>="<a class="attribute-value">required</a>"&gt;</span><span>Created date:</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line303"><span>                                
+</span></span><span id="line304"><span>                                    </span><span>&lt;<span class="start-tag">p</span> <span class="attribute-name">class</span>="<a class="attribute-value">datetime</a>"&gt;</span><span>
+</span></span><span id="line305"><span>  Date: </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">name</span>="<a class="attribute-value">created_date_0</a>" <span class="attribute-name">value</span>="<a class="attribute-value">2026-03-03</a>" <span class="attribute-name">class</span>="<a class="attribute-value">vDateField</a>" <span class="attribute-name">size</span>="<a class="attribute-value">10</a>" <span class="attribute-name">required</span> <span class="attribute-name">id</span>="<a class="attribute-value">id_created_date_0</a>"&gt;</span><span>
+</span></span><span id="line306"><span>
+</span></span><span id="line307"><span></span><span>&lt;<span class="start-tag">br</span>&gt;</span><span>
+</span></span><span id="line308"><span>  Time: </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">name</span>="<a class="attribute-value">created_date_1</a>" <span class="attribute-name">value</span>="<a class="attribute-value">17:57:46</a>" <span class="attribute-name">class</span>="<a class="attribute-value">vTimeField</a>" <span class="attribute-name">size</span>="<a class="attribute-value">8</a>" <span class="attribute-name">required</span> <span class="attribute-name">id</span>="<a class="attribute-value">id_created_date_1</a>"&gt;</span><span>
+</span></span><span id="line309"><span>
+</span></span><span id="line310"><span>
+</span></span><span id="line311"><span></span><span>&lt;/<span class="end-tag">p</span>&gt;</span><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">hidden</a>" <span class="attribute-name">name</span>="<a class="attribute-value">initial-created_date_0</a>" <span class="attribute-name">value</span>="<a class="attribute-value">2026-03-03</a>" <span class="attribute-name">id</span>="<a class="attribute-value">initial-id_created_date_0</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">hidden</a>" <span class="attribute-name">name</span>="<a class="attribute-value">initial-created_date_1</a>" <span class="attribute-name">value</span>="<a class="attribute-value">17:57:46</a>" <span class="attribute-name">id</span>="<a class="attribute-value">initial-id_created_date_1</a>"&gt;</span><span>
+</span></span><span id="line312"><span>                                
+</span></span><span id="line313"><span>                            
+</span></span><span id="line314"><span>                        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line315"><span>                    
+</span></span><span id="line316"><span>                </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line317"><span>            
+</span></span><span id="line318"><span>            
+</span></span><span id="line319"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line320"><span>    
+</span></span><span id="line321"><span>        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">form-row field-published_date</a>"&gt;</span><span>
+</span></span><span id="line322"><span>            
+</span></span><span id="line323"><span>            
+</span></span><span id="line324"><span>                </span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line325"><span>                    
+</span></span><span id="line326"><span>                        </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">flex-container</a>"&gt;</span><span>
+</span></span><span id="line327"><span>                            
+</span></span><span id="line328"><span>                                </span><span>&lt;<span class="start-tag">label</span>&gt;</span><span>Published date:</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line329"><span>                                
+</span></span><span id="line330"><span>                                    </span><span>&lt;<span class="start-tag">p</span> <span class="attribute-name">class</span>="<a class="attribute-value">datetime</a>"&gt;</span><span>
+</span></span><span id="line331"><span>  Date: </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">name</span>="<a class="attribute-value">published_date_0</a>" <span class="attribute-name">class</span>="<a class="attribute-value">vDateField</a>" <span class="attribute-name">size</span>="<a class="attribute-value">10</a>" <span class="attribute-name">id</span>="<a class="attribute-value">id_published_date_0</a>"&gt;</span><span>
+</span></span><span id="line332"><span>
+</span></span><span id="line333"><span></span><span>&lt;<span class="start-tag">br</span>&gt;</span><span>
+</span></span><span id="line334"><span>  Time: </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">name</span>="<a class="attribute-value">published_date_1</a>" <span class="attribute-name">class</span>="<a class="attribute-value">vTimeField</a>" <span class="attribute-name">size</span>="<a class="attribute-value">8</a>" <span class="attribute-name">id</span>="<a class="attribute-value">id_published_date_1</a>"&gt;</span><span>
+</span></span><span id="line335"><span>
+</span></span><span id="line336"><span>
+</span></span><span id="line337"><span></span><span>&lt;/<span class="end-tag">p</span>&gt;</span><span>
+</span></span><span id="line338"><span>                                
+</span></span><span id="line339"><span>                            
+</span></span><span id="line340"><span>                        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line341"><span>                    
+</span></span><span id="line342"><span>                </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line343"><span>            
+</span></span><span id="line344"><span>            
+</span></span><span id="line345"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line346"><span>    
+</span></span><span id="line347"><span>    
+</span></span><span id="line348"><span></span><span>&lt;/<span class="end-tag">fieldset</span>&gt;</span><span>
+</span></span><span id="line349"><span>
+</span></span><span id="line350"><span>
+</span></span><span id="line351"><span>
+</span></span><span id="line352"><span>
+</span></span><span id="line353"><span>
+</span></span><span id="line354"><span>
+</span></span><span id="line355"><span>
+</span></span><span id="line356"><span>
+</span></span><span id="line357"><span>
+</span></span><span id="line358"><span>
+</span></span><span id="line359"><span>
+</span></span><span id="line360"><span>
+</span></span><span id="line361"><span>
+</span></span><span id="line362"><span></span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">submit-row</a>"&gt;</span><span>
+</span></span><span id="line363"><span>
+</span></span><span id="line364"><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">submit</a>" <span class="attribute-name">value</span>="<a class="attribute-value">Save</a>" <span class="attribute-name">class</span>="<a class="attribute-value">default</a>" <span class="attribute-name">name</span>="<a class="attribute-value">_save</a>"&gt;</span><span>
+</span></span><span id="line365"><span>
+</span></span><span id="line366"><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">submit</a>" <span class="attribute-name">value</span>="<a class="attribute-value">Save and add another</a>" <span class="attribute-name">name</span>="<a class="attribute-value">_addanother</a>"&gt;</span><span>
+</span></span><span id="line367"><span></span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">type</span>="<a class="attribute-value">submit</a>" <span class="attribute-name">value</span>="<a class="attribute-value">Save and continue editing</a>" <span class="attribute-name">name</span>="<a class="attribute-value">_continue</a>"&gt;</span><span>
+</span></span><span id="line368"><span>
+</span></span><span id="line369"><span>
+</span></span><span id="line370"><span>
+</span></span><span id="line371"><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line372"><span>
+</span></span><span id="line373"><span>
+</span></span><span id="line374"><span>
+</span></span><span id="line375"><span>    </span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">id</span>="<a class="attribute-value">django-admin-form-add-constants</a>"
+</span></span><span id="line376"><span>            <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/change_form.js">/static/admin/js/change_form.js</a>"
+</span></span><span id="line377"><span>            
+</span></span><span id="line378"><span>                <span class="attribute-name">data-model-name</span>="<a class="attribute-value">post</a>"
+</span></span><span id="line379"><span>            
+</span></span><span id="line380"><span>            <span class="attribute-name">async</span>&gt;</span><span>
+</span></span><span id="line381"><span>    </span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line382"><span>
+</span></span><span id="line383"><span>
+</span></span><span id="line384"><span>
+</span></span><span id="line385"><span>
+</span></span><span id="line386"><span></span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">id</span>="<a class="attribute-value">django-admin-prepopulated-fields-constants</a>"
+</span></span><span id="line387"><span>        <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:http://localhost:8000/static/admin/js/prepopulate_init.js">/static/admin/js/prepopulate_init.js</a>"
+</span></span><span id="line388"><span>        <span class="attribute-name">data-prepopulated-fields</span>="<a class="attribute-value">[]</a>"&gt;</span><span>
+</span></span><span id="line389"><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line390"><span>
+</span></span><span id="line391"><span>
+</span></span><span id="line392"><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line393"><span></span><span>&lt;/<span class="end-tag">form</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line394"><span>
+</span></span><span id="line395"><span>          
+</span></span><span id="line396"><span>          </span><span>&lt;<span class="start-tag">br</span> <span class="attribute-name">class</span>="<a class="attribute-value">clear</a>"&gt;</span><span>
+</span></span><span id="line397"><span>        </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line398"><span>        </span><span class="comment">&lt;!-- END Content --&gt;</span><span>
+</span></span><span id="line399"><span>      </span><span>&lt;/<span class="end-tag">main</span>&gt;</span><span>
+</span></span><span id="line400"><span>    </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line401"><span>    </span><span>&lt;<span class="start-tag">footer</span> <span class="attribute-name">id</span>="<a class="attribute-value">footer</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">footer</span>&gt;</span><span>
+</span></span><span id="line402"><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line403"><span></span><span class="comment">&lt;!-- END Container --&gt;</span><span>
+</span></span><span id="line404"><span>
+</span></span><span id="line405"><span></span><span class="comment">&lt;!-- SVGs --&gt;</span><span>
+</span></span><span id="line406"><span></span><span>&lt;<span class="start-tag">svg</span> <span class="attribute-name">xmlns</span>="<a class="attribute-value">http://www.w3.org/2000/svg</a>" <span class="attribute-name">class</span>="<a class="attribute-value">base-svgs</a>"&gt;</span><span>
+</span></span><span id="line407"><span>  </span><span>&lt;<span class="start-tag">symbol</span> <span class="attribute-name">viewBox</span>="<a class="attribute-value">0 0 24 24</a>" <span class="attribute-name">width</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">height</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">id</span>="<a class="attribute-value">icon-auto</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M0 0h24v24H0z</a>" <span class="attribute-name">fill</span>="<a class="attribute-value">currentColor</a>"<span>/</span>&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z</a>"<span>/</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">symbol</span>&gt;</span><span>
+</span></span><span id="line408"><span>  </span><span>&lt;<span class="start-tag">symbol</span> <span class="attribute-name">viewBox</span>="<a class="attribute-value">0 0 24 24</a>" <span class="attribute-name">width</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">height</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">id</span>="<a class="attribute-value">icon-moon</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M0 0h24v24H0z</a>" <span class="attribute-name">fill</span>="<a class="attribute-value">currentColor</a>"<span>/</span>&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z</a>"<span>/</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">symbol</span>&gt;</span><span>
+</span></span><span id="line409"><span>  </span><span>&lt;<span class="start-tag">symbol</span> <span class="attribute-name">viewBox</span>="<a class="attribute-value">0 0 24 24</a>" <span class="attribute-name">width</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">height</span>="<a class="attribute-value">1.5rem</a>" <span class="attribute-name">id</span>="<a class="attribute-value">icon-sun</a>"&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M0 0h24v24H0z</a>" <span class="attribute-name">fill</span>="<a class="attribute-value">currentColor</a>"<span>/</span>&gt;</span><span></span><span>&lt;<span class="start-tag">path</span> <span class="attribute-name">d</span>="<a class="attribute-value">M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z</a>"<span>/</span>&gt;</span><span></span><span>&lt;/<span class="end-tag">symbol</span>&gt;</span><span>
+</span></span><span id="line410"><span></span><span>&lt;/<span class="end-tag">svg</span>&gt;</span><span>
+</span></span><span id="line411"><span></span><span class="comment">&lt;!-- END SVGs --&gt;</span><span>
+</span></span><span id="line412"><span>
+</span></span><span id="line413"><span></span><span>&lt;/<span class="end-tag">body</span>&gt;</span><span>
+</span></span><span id="line414"><span></span><span>&lt;/<span class="end-tag">html</span>&gt;</span><span>
+</span></span><span id="line415"><span></span></span></body></html>

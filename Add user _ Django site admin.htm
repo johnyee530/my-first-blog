@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="auto"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>Add user | Django site admin</title>
+<link rel="stylesheet" href="Add%20user%20_%20Django%20site%20admin_files/base.css">
+
+  <link rel="stylesheet" href="Add%20user%20_%20Django%20site%20admin_files/dark_mode.css">
+  <script src="Add%20user%20_%20Django%20site%20admin_files/theme.js"></script>
+
+
+<link rel="stylesheet" href="Add%20user%20_%20Django%20site%20admin_files/forms.css">
+
+
+  
+<script src="Add%20user%20_%20Django%20site%20admin_files/%E6%9C%AA%E5%91%BD%E5%90%8D"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/jquery.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/jquery.init.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/core.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/RelatedObjectLookups.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/actions.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/urlify.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/prepopulate.js"></script>
+<script src="Add%20user%20_%20Django%20site%20admin_files/xregexp.js"></script>
+
+  <link rel="stylesheet" href="Add%20user%20_%20Django%20site%20admin_files/unusable_password_field.css">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Add%20user%20_%20Django%20site%20admin_files/responsive.css">
+    
+
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+
+<body class="popup  app-auth model-user change-form" data-admin-utc-offset="28800">
+<a href="#content-start" class="skip-to-content-link">Skip to main content</a>
+<!-- Container -->
+<div id="container">
+
+    
+
+    <div class="main" id="main">
+      
+      <main id="content-start" class="content" tabindex="-1">
+        
+          
+        
+        <!-- Content -->
+        <div id="content" class="colM">
+          
+          <h1>Add user</h1>
+          
+          <div id="content-main">
+
+
+
+<form method="post" id="user_form" novalidate=""><input type="hidden" name="csrfmiddlewaretoken" value="X3EHgGbID58zhOUGRWWYtga3I4JOC8snwIliPq1dpOE6kC089TcWZewyqC1yBlAF">
+  
+
+<div>
+<input type="hidden" name="_popup" value="1">
+<input type="hidden" name="_to_field" value="id">
+
+
+
+
+
+  <fieldset class="module aligned wide">
+    
+    
+    
+        <div class="form-row field-username">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label class="required" for="id_username">Username:</label>
+                                
+                                    <input type="text" name="username" class="vTextField" maxlength="150" autocapitalize="none" autocomplete="username" autofocus="" required="" aria-describedby="id_username_helptext" id="id_username">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_username_helptext">
+                            <div>Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-usable_password">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label>Password-based authentication:</label>
+                                
+                                    <div id="id_usable_password" class="radiolist inline"><div>
+    <label for="id_usable_password_0"><input type="radio" name="usable_password" value="true" class="radiolist inline" id="id_usable_password_0" checked="checked">
+ Enabled</label>
+
+</div><div>
+    <label for="id_usable_password_1"><input type="radio" name="usable_password" value="false" class="radiolist inline" id="id_usable_password_1">
+ Disabled</label>
+
+</div>
+</div>
+                                
+                            
+                        </div>
+                    
+                        <div class="help">
+                            <div>Whether the user will be able to 
+authenticate using a password or not. If disabled, they may still be 
+able to authenticate using other backends, such as Single Sign-On or 
+LDAP.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-password1">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_password1">Password:</label>
+                                
+                                    <input type="password" name="password1" autocomplete="new-password" aria-describedby="id_password1_helptext" id="id_password1">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_password1_helptext">
+                            <div><ul><li>Your password can’t be too similar to your other personal information.</li><li>Your password must contain at least 8 characters.</li><li>Your password can’t be a commonly used password.</li><li>Your password can’t be entirely numeric.</li></ul></div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-password2">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_password2">Password confirmation:</label>
+                                
+                                    <input type="password" name="password2" autocomplete="new-password" aria-describedby="id_password2_helptext" id="id_password2">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_password2_helptext">
+                            <div>Enter the same password as before, for verification.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="submit-row">
+
+<input type="submit" value="Save" class="default" name="_save">
+
+
+
+
+
+
+</div>
+
+
+
+  
+    <script id="django-admin-form-add-constants" src="Add%20user%20_%20Django%20site%20admin_files/change_form.js" data-model-name="user" async="">
+    </script>
+
+  <script src="Add%20user%20_%20Django%20site%20admin_files/unusable_password_field.js" defer="defer"></script>
+
+
+
+
+<script id="django-admin-prepopulated-fields-constants" src="Add%20user%20_%20Django%20site%20admin_files/prepopulate_init.js" data-prepopulated-fields="[]">
+</script>
+
+
+</div>
+</form></div>
+
+          
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"></path></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"></path></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"></path></symbol>
+</svg>
+<!-- END SVGs -->
+
+
+
+</body></html>

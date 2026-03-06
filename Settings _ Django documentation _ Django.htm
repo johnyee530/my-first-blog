@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="ROBOTS" content="ALL">
+    <meta name="MSSmartTagsPreventParsing" content="true">
+    <meta name="Copyright" content="Django Software Foundation">
+    <meta name="keywords" content="Python, Django, framework, open-source">
+    <meta name="description" content="">
+    <meta name="fediverse:creator" content="@django@fosstodon.org">
+    
+  
+    
+      
+    
+  
+  <link rel="canonical" href="https://docs.djangoproject.com/en/6.0/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="el" href="https://docs.djangoproject.com/el/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="en" href="https://docs.djangoproject.com/en/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="es" href="https://docs.djangoproject.com/es/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="fr" href="https://docs.djangoproject.com/fr/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="id" href="https://docs.djangoproject.com/id/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="it" href="https://docs.djangoproject.com/it/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="ja" href="https://docs.djangoproject.com/ja/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="ko" href="https://docs.djangoproject.com/ko/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="pl" href="https://docs.djangoproject.com/pl/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="pt-br" href="https://docs.djangoproject.com/pt-br/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="sv" href="https://docs.djangoproject.com/sv/5.2/ref/settings/">
+  
+    
+      
+    
+    <link rel="alternate" hreflang="zh-hans" href="https://docs.djangoproject.com/zh-hans/5.2/ref/settings/">
+  
+
+  <link rel="search" type="application/opensearchdescription+xml" href="https://docs.djangoproject.com/en/5.2/search/description/" title="Django documentation">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="https://static.djangoproject.com/img/icon-touch.e4872c4da341.png">
+    <link rel="icon" sizes="192x192" href="https://static.djangoproject.com/img/icon-touch.e4872c4da341.png">
+    <link rel="shortcut icon" href="https://static.djangoproject.com/img/favicon.6dbf28c0650e.ico">
+    <meta name="msapplication-TileColor" content="#113228">
+    <meta name="msapplication-TileImage" content="https://static.djangoproject.com/img/icon-tile.b01ac0ef9f67.png">
+    <meta name="theme-color" content="#0C4B33">
+
+    
+      <meta property="og:title" content="Settings | Django documentation">
+      <meta property="og:description" content="The web framework for perfectionists with deadlines.">
+      <meta property="og:image" content="https://static.djangoproject.com/img/logos/django-logo-negative.1d528e2cb5fb.png">
+      <meta property="og:image:alt" content="Django logo">
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="546">
+      <meta property="og:image:type" content="image/png">
+      <meta property="og:url" content="https://docs.djangoproject.com/en/5.2/ref/settings/">
+      <meta property="og:site_name" content="Django Project">
+
+      <meta property="twitter:creator" content="djangoproject">
+      <meta property="twitter:site" content="djangoproject">
+      <meta property="twitter:card" content="summary">
+    
+
+    <title>Settings | Django documentation | Django</title>
+
+    <link rel="stylesheet" href="Settings%20_%20Django%20documentation%20_%20Django_files/output.bd0073bda055.css">
+
+    <script src="Settings%20_%20Django%20documentation%20_%20Django_files/switch-dark-mode.139625c684db.js"></script>
+    
+  </head>
+
+  <body id="generic" class="">
+    
+  
+
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+
+<header id="top">
+  <div class="container container--flex--wrap--mobile">
+    <a class="logo" href="https://www.djangoproject.com/">Django</a>
+    <p class="meta">The web framework for perfectionists with deadlines.</p>
+    <button class="menu-button">
+      <i class="icon icon-reorder"></i>
+      <span class="visuallyhidden">Menu</span>
+    </button>
+    <nav aria-labelledby="navigation-header">
+      <span id="navigation-header" class="visuallyhidden">Main navigation</span>
+      <ul>
+        <li>
+          <a href="https://www.djangoproject.com/start/overview/">Overview</a>
+        </li>
+        <li>
+          <a href="https://www.djangoproject.com/download/">Download</a>
+        </li>
+        <li class="active">
+          <a href="https://docs.djangoproject.com/">Documentation</a>
+        </li>
+        <li>
+          <a href="https://www.djangoproject.com/weblog/">News</a>
+        </li>
+        <li>
+          <a href="https://github.com/django/django" target="_blank" rel="noopener">Code</a>
+        </li>
+        <li>
+          <a href="https://code.djangoproject.com/">Issues</a>
+        </li>
+        <li>
+          <a href="https://www.djangoproject.com/community/">Community</a>
+        </li>
+        <li>
+          <a href="https://www.djangoproject.com/foundation/">Foundation</a>
+        </li>
+        <li>
+          <a href="https://www.djangoproject.com/fundraising/">♥ Donate</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      
+<search class="search form-input" aria-labelledby="docs-search-label">
+  <form action="https://docs.djangoproject.com/en/5.2/search/">
+    <label id="docs-search-label" class="visuallyhidden" for="id_q">Search</label>
+    <input type="search" name="q" placeholder="Search" id="id_q">
+    <input type="hidden" name="category" value="">
+
+    <button type="submit">
+      <i class="icon icon-search" aria-hidden="true"></i>
+      <span class="visuallyhidden">Submit</span>
+    </button>
+  </form>
+</search>
+
+      
+
+<button class="theme-toggle">
+  <div class="visually-hidden theme-label-when-auto">Toggle theme (current theme: auto)</div>
+  <div class="visually-hidden theme-label-when-light">Toggle theme (current theme: light)</div>
+  <div class="visually-hidden theme-label-when-dark">Toggle theme (current theme: dark)</div>
+
+  <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+  <svg aria-hidden="true" class="theme-icon-when-auto">
+    <use xlink:href="#icon-auto"></use>
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-dark">
+    <use xlink:href="#icon-moon"></use>
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-light">
+    <use xlink:href="#icon-sun"></use>
+  </svg>
+</button>
+
+    </div>
+  </div>
+</header>
+
+    
+
+    <section class="copy-banner">
+      <div class="container 
+  container--flex container--flex--wrap--mobile
+">
+        
+  <p><a href="https://docs.djangoproject.com/en/5.2/">Documentation</a></p>
+
+      </div>
+    </section>
+
+    <div id="billboard">
+      
+    </div>
+
+    <div class="container sidebar-right">
+      <main id="main-content">
+
+        
+          
+        
+
+        
+  <div id="version-switcher">
+    <ul id="faq-link">
+      <li class="current-link">
+        <a href="https://docs.djangoproject.com/en/5.2/faq/help/">
+          <span>Getting Help</span>
+        </a>
+      </li>
+    </ul>
+    <ul id="doc-languages" class="language-switcher doc-switcher">
+      <li class="current">
+        <button>Language: <strong>en</strong></button>
+      </li>
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/zh-hans/5.2/ref/settings/">zh-hans</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/sv/5.2/ref/settings/">sv</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/pt-br/5.2/ref/settings/">pt-br</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/pl/5.2/ref/settings/">pl</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/ko/5.2/ref/settings/">ko</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/ja/5.2/ref/settings/">ja</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/it/5.2/ref/settings/">it</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/id/5.2/ref/settings/">id</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/fr/5.2/ref/settings/">fr</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/es/5.2/ref/settings/">es</a>
+          </li>
+        
+      
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/el/5.2/ref/settings/">el</a>
+          </li>
+        
+      
+    </ul>
+
+    
+    <ul id="doc-versions" class="version-switcher doc-switcher">
+      <li class="current ">
+        <button>Documentation version:
+          <strong>5.2</strong>
+        </button>
+      </li>
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/dev/ref/settings/">dev</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/6.0/ref/settings/">6.0</a>
+          </li>
+        
+      
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/5.1/ref/settings/">5.1</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/5.0/ref/settings/">5.0</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/4.2/ref/settings/">4.2</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/4.1/ref/settings/">4.1</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/4.0/ref/settings/">4.0</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/3.2/ref/settings/">3.2</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/3.1/ref/settings/">3.1</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/3.0/ref/settings/">3.0</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/2.2/ref/settings/">2.2</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/2.1/ref/settings/">2.1</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/2.0/ref/settings/">2.0</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/1.11/ref/settings/">1.11</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/1.10/ref/settings/">1.10</a>
+          </li>
+        
+      
+        
+          <li class="other">
+            
+              
+            
+            <a href="https://docs.djangoproject.com/en/1.8/ref/settings/">1.8</a>
+          </li>
+        
+      
+    </ul>
+    <ul id="backtotop-link">
+      <li class="current-link">
+        <a href="#top" aria-label="Back to top" class="icon-chevron-up-align"><i class="icon icon-chevron-up"></i></a>
+      </li>
+    </ul>
+  </div>
+
+  
+    <article id="docs-content">
+      <section id="s-settings">
+<span id="settings"></span><h1>Settings<a class="headerlink" href="#settings" title="Link to this heading">¶</a></h1>
+<nav class="contents local" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#core-settings" id="id12">Core Settings</a></p></li>
+<li><p><a class="reference internal" href="#auth" id="id13">Auth</a></p></li>
+<li><p><a class="reference internal" href="#messages" id="id14">Messages</a></p></li>
+<li><p><a class="reference internal" href="#sessions" id="id15">Sessions</a></p></li>
+<li><p><a class="reference internal" href="#sites" id="id16">Sites</a></p></li>
+<li><p><a class="reference internal" href="#static-files" id="id17">Static Files</a></p></li>
+<li><p><a class="reference internal" href="#core-settings-topical-index" id="id18">Core Settings Topical Index</a></p></li>
+</ul>
+</nav>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Be careful when you override settings, especially when the default value
+is a non-empty list or dictionary, such as <a class="reference internal" href="#std-setting-STATICFILES_FINDERS"><code class="xref std std-setting docutils literal notranslate"><span class="pre">STATICFILES_FINDERS</span></code></a>.
+Make sure you keep the components required by the features of Django you
+wish to use.</p>
+</div>
+<section id="s-core-settings">
+<span id="core-settings"></span><h2><a class="toc-backref" href="#id12" role="doc-backlink">Core Settings</a><a class="headerlink" href="#core-settings" title="Link to this heading">¶</a></h2>
+<p>Here’s a list of settings available in Django core and their default values.
+Settings provided by contrib apps are listed below, followed by a topical index
+of the core settings. For introductory material, see the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/settings/"><span class="doc">settings topic
+guide</span></a>.</p>
+<section id="s-absolute-url-overrides">
+<span id="s-std-setting-ABSOLUTE_URL_OVERRIDES"></span><span id="absolute-url-overrides"></span><span id="std-setting-ABSOLUTE_URL_OVERRIDES"></span><h3><code class="docutils literal notranslate"><span class="pre">ABSOLUTE_URL_OVERRIDES</span></code><a class="headerlink" href="#absolute-url-overrides" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">{}</span></code> (Empty dictionary)</p>
+<p>A dictionary mapping <code class="docutils literal notranslate"><span class="pre">"app_label.model_name"</span></code> strings to functions that take
+a model object and return its URL. This is a way of inserting or overriding
+<code class="docutils literal notranslate"><span class="pre">get_absolute_url()</span></code> methods on a per-installation basis. Example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ABSOLUTE_URL_OVERRIDES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"blogs.blog"</span><span class="p">:</span> <span class="k">lambda</span> <span class="n">o</span><span class="p">:</span> <span class="s2">"/blogs/</span><span class="si">%s</span><span class="s2">/"</span> <span class="o">%</span> <span class="n">o</span><span class="o">.</span><span class="n">slug</span><span class="p">,</span>
+    <span class="s2">"news.story"</span><span class="p">:</span> <span class="k">lambda</span> <span class="n">o</span><span class="p">:</span> <span class="s2">"/stories/</span><span class="si">%s</span><span class="s2">/</span><span class="si">%s</span><span class="s2">/"</span> <span class="o">%</span> <span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">pub_year</span><span class="p">,</span> <span class="n">o</span><span class="o">.</span><span class="n">slug</span><span class="p">),</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>The model name used in this setting should be all lowercase, regardless of the
+case of the actual model class name.</p>
+</section>
+<section id="s-admins">
+<span id="s-std-setting-ADMINS"></span><span id="admins"></span><span id="std-setting-ADMINS"></span><h3><code class="docutils literal notranslate"><span class="pre">ADMINS</span></code><a class="headerlink" href="#admins" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">[]</span></code> (Empty list)</p>
+<p>A list of all the people who get code error notifications. When
+<a class="reference internal" href="#std-setting-DEBUG"><code class="xref std std-setting docutils literal notranslate"><span class="pre">DEBUG=False</span></code></a> and <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/logging/#django.utils.log.AdminEmailHandler" title="django.utils.log.AdminEmailHandler"><code class="xref py py-class docutils literal notranslate"><span class="pre">AdminEmailHandler</span></code></a>
+is configured in <a class="reference internal" href="#std-setting-LOGGING"><code class="xref std std-setting docutils literal notranslate"><span class="pre">LOGGING</span></code></a> (done by default), Django emails these
+people the details of exceptions raised in the request/response cycle.</p>
+<p>Each item in the list should be a tuple of (Full name, email address). Example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[(</span><span class="s2">"John"</span><span class="p">,</span> <span class="s2">"john@example.com"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"Mary"</span><span class="p">,</span> <span class="s2">"mary@example.com"</span><span class="p">)]</span>
+</pre></div>
+</div>
+</section>
+<section id="s-allowed-hosts">
+<span id="s-std-setting-ALLOWED_HOSTS"></span><span id="allowed-hosts"></span><span id="std-setting-ALLOWED_HOSTS"></span><h3><code class="docutils literal notranslate"><span class="pre">ALLOWED_HOSTS</span></code><a class="headerlink" href="#allowed-hosts" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">[]</span></code> (Empty list)</p>
+<p>A list of strings representing the host/domain names that this Django site can
+serve. This is a security measure to prevent <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/security/#host-headers-virtual-hosting"><span class="std std-ref">HTTP Host header attacks</span></a>, which are possible even under many
+seemingly-safe web server configurations.</p>
+<p>Values in this list can be fully qualified names (e.g. <code class="docutils literal notranslate"><span class="pre">'www.example.com'</span></code>),
+in which case they will be matched against the request’s <code class="docutils literal notranslate"><span class="pre">Host</span></code> header
+exactly (case-insensitive, not including port). A value beginning with a period
+can be used as a subdomain wildcard: <code class="docutils literal notranslate"><span class="pre">'.example.com'</span></code> will match
+<code class="docutils literal notranslate"><span class="pre">example.com</span></code>, <code class="docutils literal notranslate"><span class="pre">www.example.com</span></code>, and any other subdomain of
+<code class="docutils literal notranslate"><span class="pre">example.com</span></code>. A value of <code class="docutils literal notranslate"><span class="pre">'*'</span></code> will match anything; in this case you are
+responsible to provide your own validation of the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header (perhaps in a
+middleware; if so this middleware must be listed first in
+<a class="reference internal" href="#std-setting-MIDDLEWARE"><code class="xref std std-setting docutils literal notranslate"><span class="pre">MIDDLEWARE</span></code></a>).</p>
+<p>Django also allows the <a class="reference external" href="https://en.wikipedia.org/wiki/Fully_qualified_domain_name">fully qualified domain name (FQDN)</a> of any entries.
+Some browsers include a trailing dot in the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header which Django
+strips when performing host validation.</p>
+<p>If the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header (or <code class="docutils literal notranslate"><span class="pre">X-Forwarded-Host</span></code> if
+<a class="reference internal" href="#std-setting-USE_X_FORWARDED_HOST"><code class="xref std std-setting docutils literal notranslate"><span class="pre">USE_X_FORWARDED_HOST</span></code></a> is enabled) does not match any value in this
+list, the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/request-response/#django.http.HttpRequest.get_host" title="django.http.HttpRequest.get_host"><code class="xref py py-meth docutils literal notranslate"><span class="pre">django.http.HttpRequest.get_host()</span></code></a> method will raise
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/exceptions/#django.core.exceptions.SuspiciousOperation" title="django.core.exceptions.SuspiciousOperation"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SuspiciousOperation</span></code></a>.</p>
+<p>When <a class="reference internal" href="#std-setting-DEBUG"><code class="xref std std-setting docutils literal notranslate"><span class="pre">DEBUG</span></code></a> is <code class="docutils literal notranslate"><span class="pre">True</span></code> and <code class="docutils literal notranslate"><span class="pre">ALLOWED_HOSTS</span></code> is empty, the host
+is validated against <code class="docutils literal notranslate"><span class="pre">['.localhost',</span> <span class="pre">'127.0.0.1',</span> <span class="pre">'[::1]']</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">ALLOWED_HOSTS</span></code> is also <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/testing/advanced/#topics-testing-advanced-multiple-hosts"><span class="std std-ref">checked when running tests</span></a>.</p>
+<p>This validation only applies via <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/request-response/#django.http.HttpRequest.get_host" title="django.http.HttpRequest.get_host"><code class="xref py py-meth docutils literal notranslate"><span class="pre">get_host()</span></code></a>;
+if your code accesses the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header directly from <code class="docutils literal notranslate"><span class="pre">request.META</span></code> you
+are bypassing this security protection.</p>
+</section>
+<section id="s-append-slash">
+<span id="s-std-setting-APPEND_SLASH"></span><span id="append-slash"></span><span id="std-setting-APPEND_SLASH"></span><h3><code class="docutils literal notranslate"><span class="pre">APPEND_SLASH</span></code><a class="headerlink" href="#append-slash" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+<p>When set to <code class="docutils literal notranslate"><span class="pre">True</span></code>, if the request URL does not match any of the patterns
+in the URLconf and it doesn’t end in a slash, an HTTP redirect is issued to the
+same URL with a slash appended. Note that the redirect may cause any data
+submitted in a POST request to be lost.</p>
+<p>The <a class="reference internal" href="#std-setting-APPEND_SLASH"><code class="xref std std-setting docutils literal notranslate"><span class="pre">APPEND_SLASH</span></code></a> setting is only used if
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/middleware/#django.middleware.common.CommonMiddleware" title="django.middleware.common.CommonMiddleware"><code class="xref py py-class docutils literal notranslate"><span class="pre">CommonMiddleware</span></code></a> is installed
+(see <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/http/middleware/"><span class="doc">Middleware</span></a>). See also <a class="reference internal" href="#std-setting-PREPEND_WWW"><code class="xref std std-setting docutils literal notranslate"><span class="pre">PREPEND_WWW</span></code></a>.</p>
+</section>
+<section id="s-caches">
+<span id="s-std-setting-CACHES"></span><span id="caches"></span><span id="std-setting-CACHES"></span><h3><code class="docutils literal notranslate"><span class="pre">CACHES</span></code><a class="headerlink" href="#caches" title="Link to this heading">¶</a></h3>
+<p>Default:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
+    <span class="s2">"default"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"BACKEND"</span><span class="p">:</span> <span class="s2">"django.core.cache.backends.locmem.LocMemCache"</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>A dictionary containing the settings for all caches to be used with
+Django. It is a nested dictionary whose contents maps cache aliases
+to a dictionary containing the options for an individual cache.</p>
+<p>The <a class="reference internal" href="#std-setting-CACHES"><code class="xref std std-setting docutils literal notranslate"><span class="pre">CACHES</span></code></a> setting must configure a <code class="docutils literal notranslate"><span class="pre">default</span></code> cache;
+any number of additional caches may also be specified. If you
+are using a cache backend other than the local memory cache, or
+you need to define multiple caches, other options will be required.
+The following cache options are available.</p>
+<section id="s-backend">
+<span id="s-std-setting-CACHES-BACKEND"></span><span id="backend"></span><span id="std-setting-CACHES-BACKEND"></span><h4><code class="docutils literal notranslate"><span class="pre">BACKEND</span></code><a class="headerlink" href="#backend" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>The cache backend to use. The built-in cache backends are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.db.DatabaseCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.dummy.DummyCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.filebased.FileBasedCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.locmem.LocMemCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.memcached.PyMemcacheCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.memcached.PyLibMCCache'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.core.cache.backends.redis.RedisCache'</span></code></p></li>
+</ul>
+<p>You can use a cache backend that doesn’t ship with Django by setting
+<a class="reference internal" href="#std-setting-CACHES-BACKEND"><code class="xref std std-setting docutils literal notranslate"><span class="pre">BACKEND</span></code></a> to a fully-qualified path of a cache
+backend class (i.e. <code class="docutils literal notranslate"><span class="pre">mypackage.backends.whatever.WhateverCache</span></code>).</p>
+</section>
+<section id="s-key-function">
+<span id="s-std-setting-CACHES-KEY_FUNCTION"></span><span id="key-function"></span><span id="std-setting-CACHES-KEY_FUNCTION"></span><h4><code class="docutils literal notranslate"><span class="pre">KEY_FUNCTION</span></code><a class="headerlink" href="#key-function" title="Link to this heading">¶</a></h4>
+<p>A string containing a dotted path to a function (or any callable) that defines how to
+compose a prefix, version and key into a final cache key. The default
+implementation is equivalent to the function:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">make_key</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">key_prefix</span><span class="p">,</span> <span class="n">version</span><span class="p">):</span>
+    <span class="k">return</span> <span class="s2">":"</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="n">key_prefix</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">version</span><span class="p">),</span> <span class="n">key</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>You may use any key function you want, as long as it has the same
+argument signature.</p>
+<p>See the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#cache-key-transformation"><span class="std std-ref">cache documentation</span></a> for more
+information.</p>
+</section>
+<section id="s-key-prefix">
+<span id="s-std-setting-CACHES-KEY_PREFIX"></span><span id="key-prefix"></span><span id="std-setting-CACHES-KEY_PREFIX"></span><h4><code class="docutils literal notranslate"><span class="pre">KEY_PREFIX</span></code><a class="headerlink" href="#key-prefix" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>A string that will be automatically included (prepended by default) to
+all cache keys used by the Django server.</p>
+<p>See the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#cache-key-prefixing"><span class="std std-ref">cache documentation</span></a> for more information.</p>
+</section>
+<section id="s-location">
+<span id="s-std-setting-CACHES-LOCATION"></span><span id="location"></span><span id="std-setting-CACHES-LOCATION"></span><h4><code class="docutils literal notranslate"><span class="pre">LOCATION</span></code><a class="headerlink" href="#location" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>The location of the cache to use. This might be the directory for a
+file system cache, a host and port for a memcache server, or an identifying
+name for a local memory cache. e.g.:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">CACHES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"default"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"BACKEND"</span><span class="p">:</span> <span class="s2">"django.core.cache.backends.filebased.FileBasedCache"</span><span class="p">,</span>
+        <span class="s2">"LOCATION"</span><span class="p">:</span> <span class="s2">"/var/tmp/django_cache"</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="s-options">
+<span id="s-std-setting-CACHES-OPTIONS"></span><span id="options"></span><span id="std-setting-CACHES-OPTIONS"></span><h4><code class="docutils literal notranslate"><span class="pre">OPTIONS</span></code><a class="headerlink" href="#options" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">None</span></code></p>
+<p>Extra parameters to pass to the cache backend. Available parameters
+vary depending on your cache backend.</p>
+<p>Some information on available parameters can be found in the
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#cache-arguments"><span class="std std-ref">cache arguments</span></a> documentation. For more information,
+consult your backend module’s own documentation.</p>
+</section>
+<section id="s-timeout">
+<span id="s-std-setting-CACHES-TIMEOUT"></span><span id="timeout"></span><span id="std-setting-CACHES-TIMEOUT"></span><h4><code class="docutils literal notranslate"><span class="pre">TIMEOUT</span></code><a class="headerlink" href="#timeout" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">300</span></code></p>
+<p>The number of seconds before a cache entry is considered stale. If the value of
+this setting is <code class="docutils literal notranslate"><span class="pre">None</span></code>, cache entries will not expire. A value of <code class="docutils literal notranslate"><span class="pre">0</span></code>
+causes keys to immediately expire (effectively “don’t cache”).</p>
+</section>
+<section id="s-version">
+<span id="s-std-setting-CACHES-VERSION"></span><span id="version"></span><span id="std-setting-CACHES-VERSION"></span><h4><code class="docutils literal notranslate"><span class="pre">VERSION</span></code><a class="headerlink" href="#version" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">1</span></code></p>
+<p>The default version number for cache keys generated by the Django server.</p>
+<p>See the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#cache-versioning"><span class="std std-ref">cache documentation</span></a> for more information.</p>
+</section>
+</section>
+<section id="s-cache-middleware-alias">
+<span id="s-std-setting-CACHE_MIDDLEWARE_ALIAS"></span><span id="cache-middleware-alias"></span><span id="std-setting-CACHE_MIDDLEWARE_ALIAS"></span><h3><code class="docutils literal notranslate"><span class="pre">CACHE_MIDDLEWARE_ALIAS</span></code><a class="headerlink" href="#cache-middleware-alias" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'default'</span></code></p>
+<p>The cache connection to use for the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#the-per-site-cache"><span class="std std-ref">cache middleware</span></a>.</p>
+</section>
+<section id="s-cache-middleware-key-prefix">
+<span id="s-std-setting-CACHE_MIDDLEWARE_KEY_PREFIX"></span><span id="cache-middleware-key-prefix"></span><span id="std-setting-CACHE_MIDDLEWARE_KEY_PREFIX"></span><h3><code class="docutils literal notranslate"><span class="pre">CACHE_MIDDLEWARE_KEY_PREFIX</span></code><a class="headerlink" href="#cache-middleware-key-prefix" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>A string which will be prefixed to the cache keys generated by the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#the-per-site-cache"><span class="std std-ref">cache
+middleware</span></a>. This prefix is combined with the
+<a class="reference internal" href="#std-setting-CACHES-KEY_PREFIX"><code class="xref std std-setting docutils literal notranslate"><span class="pre">KEY_PREFIX</span></code></a> setting; it does not replace it.</p>
+<p>See <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/"><span class="doc">Django’s cache framework</span></a>.</p>
+</section>
+<section id="s-cache-middleware-seconds">
+<span id="s-std-setting-CACHE_MIDDLEWARE_SECONDS"></span><span id="cache-middleware-seconds"></span><span id="std-setting-CACHE_MIDDLEWARE_SECONDS"></span><h3><code class="docutils literal notranslate"><span class="pre">CACHE_MIDDLEWARE_SECONDS</span></code><a class="headerlink" href="#cache-middleware-seconds" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">600</span></code></p>
+<p>The default integer number of seconds to cache a page for the
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/#the-per-site-cache"><span class="std std-ref">cache middleware</span></a>.</p>
+<p>See <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/cache/"><span class="doc">Django’s cache framework</span></a>.</p>
+</section>
+<section id="s-csrf-cookie-age">
+<span id="s-std-setting-CSRF_COOKIE_AGE"></span><span id="s-settings-csrf"></span><span id="csrf-cookie-age"></span><span id="std-setting-CSRF_COOKIE_AGE"></span><span id="settings-csrf"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_AGE</span></code><a class="headerlink" href="#csrf-cookie-age" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">31449600</span></code> (approximately 1 year, in seconds)</p>
+<p>The age of CSRF cookies, in seconds.</p>
+<p>The reason for setting a long-lived expiration time is to avoid problems in
+the case of a user closing a browser or bookmarking a page and then loading
+that page from a browser cache. Without persistent cookies, the form submission
+would fail in this case.</p>
+<p>Some browsers (specifically Internet Explorer) can disallow the use of
+persistent cookies or can have the indexes to the cookie jar corrupted on disk,
+thereby causing CSRF protection checks to (sometimes intermittently) fail.
+Change this setting to <code class="docutils literal notranslate"><span class="pre">None</span></code> to use session-based CSRF cookies, which
+keep the cookies in-memory instead of on persistent storage.</p>
+</section>
+<section id="s-csrf-cookie-domain">
+<span id="s-std-setting-CSRF_COOKIE_DOMAIN"></span><span id="csrf-cookie-domain"></span><span id="std-setting-CSRF_COOKIE_DOMAIN"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_DOMAIN</span></code><a class="headerlink" href="#csrf-cookie-domain" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">None</span></code></p>
+<p>The domain to be used when setting the CSRF cookie.  This can be useful for
+easily allowing cross-subdomain requests to be excluded from the normal cross
+site request forgery protection.  It should be set to a string such as
+<code class="docutils literal notranslate"><span class="pre">".example.com"</span></code> to allow a POST request from a form on one subdomain to be
+accepted by a view served from another subdomain.</p>
+<p>Please note that the presence of this setting does not imply that Django’s CSRF
+protection is safe from cross-subdomain attacks by default - please see the
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/csrf/#csrf-limitations"><span class="std std-ref">CSRF limitations</span></a> section.</p>
+</section>
+<section id="s-csrf-cookie-httponly">
+<span id="s-std-setting-CSRF_COOKIE_HTTPONLY"></span><span id="csrf-cookie-httponly"></span><span id="std-setting-CSRF_COOKIE_HTTPONLY"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_HTTPONLY</span></code><a class="headerlink" href="#csrf-cookie-httponly" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>Whether to use <code class="docutils literal notranslate"><span class="pre">HttpOnly</span></code> flag on the CSRF cookie. If this is set to
+<code class="docutils literal notranslate"><span class="pre">True</span></code>, client-side JavaScript will not be able to access the CSRF cookie.</p>
+<p>Designating the CSRF cookie as <code class="docutils literal notranslate"><span class="pre">HttpOnly</span></code> doesn’t offer any practical
+protection because CSRF is only to protect against cross-domain attacks. If an
+attacker can read the cookie via JavaScript, they’re already on the same domain
+as far as the browser knows, so they can do anything they like anyway. (XSS is
+a much bigger hole than CSRF.)</p>
+<p>Although the setting offers little practical benefit, it’s sometimes required
+by security auditors.</p>
+<p>If you enable this and need to send the value of the CSRF token with an AJAX
+request, your JavaScript must pull the value <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/howto/csrf/#acquiring-csrf-token-from-html"><span class="std std-ref">from a hidden CSRF token
+form input</span></a> instead of <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/howto/csrf/#acquiring-csrf-token-from-cookie"><span class="std std-ref">from the cookie</span></a>.</p>
+<p>See <a class="reference internal" href="#std-setting-SESSION_COOKIE_HTTPONLY"><code class="xref std std-setting docutils literal notranslate"><span class="pre">SESSION_COOKIE_HTTPONLY</span></code></a> for details on <code class="docutils literal notranslate"><span class="pre">HttpOnly</span></code>.</p>
+</section>
+<section id="s-csrf-cookie-name">
+<span id="s-std-setting-CSRF_COOKIE_NAME"></span><span id="csrf-cookie-name"></span><span id="std-setting-CSRF_COOKIE_NAME"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_NAME</span></code><a class="headerlink" href="#csrf-cookie-name" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'csrftoken'</span></code></p>
+<p>The name of the cookie to use for the CSRF authentication token. This can be
+whatever you want (as long as it’s different from the other cookie names in
+your application). See <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/csrf/"><span class="doc">Cross Site Request Forgery protection</span></a>.</p>
+</section>
+<section id="s-csrf-cookie-path">
+<span id="s-std-setting-CSRF_COOKIE_PATH"></span><span id="csrf-cookie-path"></span><span id="std-setting-CSRF_COOKIE_PATH"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_PATH</span></code><a class="headerlink" href="#csrf-cookie-path" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'/'</span></code></p>
+<p>The path set on the CSRF cookie. This should either match the URL path of your
+Django installation or be a parent of that path.</p>
+<p>This is useful if you have multiple Django instances running under the same
+hostname. They can use different cookie paths, and each instance will only see
+its own CSRF cookie.</p>
+</section>
+<section id="s-csrf-cookie-samesite">
+<span id="s-std-setting-CSRF_COOKIE_SAMESITE"></span><span id="csrf-cookie-samesite"></span><span id="std-setting-CSRF_COOKIE_SAMESITE"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_SAMESITE</span></code><a class="headerlink" href="#csrf-cookie-samesite" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'Lax'</span></code></p>
+<p>The value of the <a class="reference external" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#samesitesamesite-value">SameSite</a> flag on the CSRF cookie. This flag prevents the
+cookie from being sent in cross-site requests.</p>
+<p>See <a class="reference internal" href="#std-setting-SESSION_COOKIE_SAMESITE"><code class="xref std std-setting docutils literal notranslate"><span class="pre">SESSION_COOKIE_SAMESITE</span></code></a> for details about <code class="docutils literal notranslate"><span class="pre">SameSite</span></code>.</p>
+</section>
+<section id="s-csrf-cookie-secure">
+<span id="s-std-setting-CSRF_COOKIE_SECURE"></span><span id="csrf-cookie-secure"></span><span id="std-setting-CSRF_COOKIE_SECURE"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_COOKIE_SECURE</span></code><a class="headerlink" href="#csrf-cookie-secure" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>Whether to use a secure cookie for the CSRF cookie. If this is set to <code class="docutils literal notranslate"><span class="pre">True</span></code>,
+the cookie will be marked as “secure”, which means browsers may ensure that the
+cookie is only sent with an HTTPS connection.</p>
+</section>
+<section id="s-csrf-use-sessions">
+<span id="s-std-setting-CSRF_USE_SESSIONS"></span><span id="csrf-use-sessions"></span><span id="std-setting-CSRF_USE_SESSIONS"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_USE_SESSIONS</span></code><a class="headerlink" href="#csrf-use-sessions" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>Whether to store the CSRF token in the user’s session instead of in a cookie.
+It requires the use of <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/http/sessions/#module-django.contrib.sessions" title="django.contrib.sessions: Provides session management for Django projects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">django.contrib.sessions</span></code></a>.</p>
+<p>Storing the CSRF token in a cookie (Django’s default) is safe, but storing it
+in the session is common practice in other web frameworks and therefore
+sometimes demanded by security auditors.</p>
+<p>Since the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/views/#error-views"><span class="std std-ref">default error views</span></a> require the CSRF token,
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/middleware/#django.contrib.sessions.middleware.SessionMiddleware" title="django.contrib.sessions.middleware.SessionMiddleware"><code class="xref py py-class docutils literal notranslate"><span class="pre">SessionMiddleware</span></code></a> must appear in
+<a class="reference internal" href="#std-setting-MIDDLEWARE"><code class="xref std std-setting docutils literal notranslate"><span class="pre">MIDDLEWARE</span></code></a> before any middleware that may raise an exception to
+trigger an error view (such as <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/exceptions/#django.core.exceptions.PermissionDenied" title="django.core.exceptions.PermissionDenied"><code class="xref py py-exc docutils literal notranslate"><span class="pre">PermissionDenied</span></code></a>)
+if you’re using <code class="docutils literal notranslate"><span class="pre">CSRF_USE_SESSIONS</span></code>. See <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/middleware/#middleware-ordering"><span class="std std-ref">Middleware ordering</span></a>.</p>
+</section>
+<section id="s-csrf-failure-view">
+<span id="s-std-setting-CSRF_FAILURE_VIEW"></span><span id="csrf-failure-view"></span><span id="std-setting-CSRF_FAILURE_VIEW"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_FAILURE_VIEW</span></code><a class="headerlink" href="#csrf-failure-view" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'django.views.csrf.csrf_failure'</span></code></p>
+<p>A dotted path to the view function to be used when an incoming request is
+rejected by the <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/csrf/"><span class="doc">CSRF protection</span></a>. The function should have
+this signature:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">csrf_failure</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">reason</span><span class="o">=</span><span class="s2">""</span><span class="p">):</span> <span class="o">...</span>
+</pre></div>
+</div>
+<p>where <code class="docutils literal notranslate"><span class="pre">reason</span></code> is a short message (intended for developers or logging, not
+for end users) indicating the reason the request was rejected. It should return
+an <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/request-response/#django.http.HttpResponseForbidden" title="django.http.HttpResponseForbidden"><code class="xref py py-class docutils literal notranslate"><span class="pre">HttpResponseForbidden</span></code></a>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">django.views.csrf.csrf_failure()</span></code> accepts an additional <code class="docutils literal notranslate"><span class="pre">template_name</span></code>
+parameter that defaults to <code class="docutils literal notranslate"><span class="pre">'403_csrf.html'</span></code>. If a template with that name
+exists, it will be used to render the page.</p>
+</section>
+<section id="s-csrf-header-name">
+<span id="s-std-setting-CSRF_HEADER_NAME"></span><span id="csrf-header-name"></span><span id="std-setting-CSRF_HEADER_NAME"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_HEADER_NAME</span></code><a class="headerlink" href="#csrf-header-name" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">'HTTP_X_CSRFTOKEN'</span></code></p>
+<p>The name of the request header used for CSRF authentication.</p>
+<p>As with other HTTP headers in <code class="docutils literal notranslate"><span class="pre">request.META</span></code>, the header name received from
+the server is normalized by converting all characters to uppercase, replacing
+any hyphens with underscores, and adding an <code class="docutils literal notranslate"><span class="pre">'HTTP_'</span></code> prefix to the name.
+For example, if your client sends a <code class="docutils literal notranslate"><span class="pre">'X-XSRF-TOKEN'</span></code> header, the setting
+should be <code class="docutils literal notranslate"><span class="pre">'HTTP_X_XSRF_TOKEN'</span></code>.</p>
+</section>
+<section id="s-csrf-trusted-origins">
+<span id="s-std-setting-CSRF_TRUSTED_ORIGINS"></span><span id="csrf-trusted-origins"></span><span id="std-setting-CSRF_TRUSTED_ORIGINS"></span><h3><code class="docutils literal notranslate"><span class="pre">CSRF_TRUSTED_ORIGINS</span></code><a class="headerlink" href="#csrf-trusted-origins" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">[]</span></code> (Empty list)</p>
+<p>A list of trusted origins for unsafe requests (e.g. <code class="docutils literal notranslate"><span class="pre">POST</span></code>).</p>
+<p>For requests that include the <code class="docutils literal notranslate"><span class="pre">Origin</span></code> header, Django’s CSRF protection
+requires that header match the origin present in the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header.</p>
+<p>For a <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/request-response/#django.http.HttpRequest.is_secure" title="django.http.HttpRequest.is_secure"><code class="xref py py-meth docutils literal notranslate"><span class="pre">secure</span></code></a> unsafe
+request that doesn’t include the <code class="docutils literal notranslate"><span class="pre">Origin</span></code> header, the request must have a
+<code class="docutils literal notranslate"><span class="pre">Referer</span></code> header that matches the origin present in the <code class="docutils literal notranslate"><span class="pre">Host</span></code> header.</p>
+<p>These checks prevent, for example, a <code class="docutils literal notranslate"><span class="pre">POST</span></code> request from
+<code class="docutils literal notranslate"><span class="pre">subdomain.example.com</span></code> from succeeding against <code class="docutils literal notranslate"><span class="pre">api.example.com</span></code>. If you
+need cross-origin unsafe requests, continuing the example, add
+<code class="docutils literal notranslate"><span class="pre">'https://subdomain.example.com'</span></code> to this list (and/or <code class="docutils literal notranslate"><span class="pre">http://...</span></code> if
+requests originate from an insecure page).</p>
+<p>The setting also supports subdomains, so you could add
+<code class="docutils literal notranslate"><span class="pre">'https://*.example.com'</span></code>, for example, to allow access from all subdomains
+of <code class="docutils literal notranslate"><span class="pre">example.com</span></code>.</p>
+</section>
+<section id="s-databases">
+<span id="s-std-setting-DATABASES"></span><span id="databases"></span><span id="std-setting-DATABASES"></span><h3><code class="docutils literal notranslate"><span class="pre">DATABASES</span></code><a class="headerlink" href="#databases" title="Link to this heading">¶</a></h3>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">{}</span></code> (Empty dictionary)</p>
+<p>A dictionary containing the settings for all databases to be used with
+Django. It is a nested dictionary whose contents map a database alias
+to a dictionary containing the options for an individual database.</p>
+<p>The <a class="reference internal" href="#std-setting-DATABASES"><code class="xref std std-setting docutils literal notranslate"><span class="pre">DATABASES</span></code></a> setting must configure a <code class="docutils literal notranslate"><span class="pre">default</span></code> database;
+any number of additional databases may also be specified.</p>
+<p>The simplest possible settings file is for a single-database setup using
+SQLite. This can be configured using the following:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">DATABASES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"default"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"ENGINE"</span><span class="p">:</span> <span class="s2">"django.db.backends.sqlite3"</span><span class="p">,</span>
+        <span class="s2">"NAME"</span><span class="p">:</span> <span class="s2">"mydatabase"</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>When connecting to other database backends, such as MariaDB, MySQL, Oracle, or
+PostgreSQL, additional connection parameters will be required. See
+the <a class="reference internal" href="#std-setting-DATABASE-ENGINE"><code class="xref std std-setting docutils literal notranslate"><span class="pre">ENGINE</span></code></a> setting below on how to specify
+other database types. This example is for PostgreSQL:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">DATABASES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"default"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"ENGINE"</span><span class="p">:</span> <span class="s2">"django.db.backends.postgresql"</span><span class="p">,</span>
+        <span class="s2">"NAME"</span><span class="p">:</span> <span class="s2">"mydatabase"</span><span class="p">,</span>
+        <span class="s2">"USER"</span><span class="p">:</span> <span class="s2">"mydatabaseuser"</span><span class="p">,</span>
+        <span class="s2">"PASSWORD"</span><span class="p">:</span> <span class="s2">"mypassword"</span><span class="p">,</span>
+        <span class="s2">"HOST"</span><span class="p">:</span> <span class="s2">"127.0.0.1"</span><span class="p">,</span>
+        <span class="s2">"PORT"</span><span class="p">:</span> <span class="s2">"5432"</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>The following inner options that may be required for more complex
+configurations are available:</p>
+<section id="s-atomic-requests">
+<span id="s-std-setting-DATABASE-ATOMIC_REQUESTS"></span><span id="atomic-requests"></span><span id="std-setting-DATABASE-ATOMIC_REQUESTS"></span><h4><code class="docutils literal notranslate"><span class="pre">ATOMIC_REQUESTS</span></code><a class="headerlink" href="#atomic-requests" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>Set this to <code class="docutils literal notranslate"><span class="pre">True</span></code> to wrap each view in a transaction on this database. See
+<a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/db/transactions/#tying-transactions-to-http-requests"><span class="std std-ref">Tying transactions to HTTP requests</span></a>.</p>
+</section>
+<section id="s-autocommit">
+<span id="s-std-setting-DATABASE-AUTOCOMMIT"></span><span id="autocommit"></span><span id="std-setting-DATABASE-AUTOCOMMIT"></span><h4><code class="docutils literal notranslate"><span class="pre">AUTOCOMMIT</span></code><a class="headerlink" href="#autocommit" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+<p>Set this to <code class="docutils literal notranslate"><span class="pre">False</span></code> if you want to <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/topics/db/transactions/#deactivate-transaction-management"><span class="std std-ref">disable Django’s transaction
+management</span></a> and implement your own.</p>
+</section>
+<section id="s-engine">
+<span id="s-std-setting-DATABASE-ENGINE"></span><span id="engine"></span><span id="std-setting-DATABASE-ENGINE"></span><h4><code class="docutils literal notranslate"><span class="pre">ENGINE</span></code><a class="headerlink" href="#engine" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>The database backend to use. The built-in database backends are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.db.backends.postgresql'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.db.backends.mysql'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.db.backends.sqlite3'</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'django.db.backends.oracle'</span></code></p></li>
+</ul>
+<p>You can use a database backend that doesn’t ship with Django by setting
+<code class="docutils literal notranslate"><span class="pre">ENGINE</span></code> to a fully-qualified path (i.e. <code class="docutils literal notranslate"><span class="pre">mypackage.backends.whatever</span></code>).</p>
+</section>
+<section id="s-host">
+<span id="s-std-setting-HOST"></span><span id="host"></span><span id="std-setting-HOST"></span><h4><code class="docutils literal notranslate"><span class="pre">HOST</span></code><a class="headerlink" href="#host" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>Which host to use when connecting to the database. An empty string means
+localhost. Not used with SQLite.</p>
+<p>If this value starts with a forward slash (<code class="docutils literal notranslate"><span class="pre">'/'</span></code>) and you’re using MySQL,
+MySQL will connect via a Unix socket to the specified socket. For example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"HOST"</span><span class="p">:</span> <span class="s2">"/var/run/mysql"</span>
+</pre></div>
+</div>
+<p>If you’re using MySQL and this value <em>doesn’t</em> start with a forward slash, then
+this value is assumed to be the host.</p>
+<p>If you’re using PostgreSQL, by default (empty <a class="reference internal" href="#std-setting-HOST"><code class="xref std std-setting docutils literal notranslate"><span class="pre">HOST</span></code></a>), the connection
+to the database is done through UNIX domain sockets (‘local’ lines in
+<code class="docutils literal notranslate"><span class="pre">pg_hba.conf</span></code>). If your UNIX domain socket is not in the standard location,
+use the same value of <code class="docutils literal notranslate"><span class="pre">unix_socket_directory</span></code> from <code class="docutils literal notranslate"><span class="pre">postgresql.conf</span></code>.
+If you want to connect through TCP sockets, set <a class="reference internal" href="#std-setting-HOST"><code class="xref std std-setting docutils literal notranslate"><span class="pre">HOST</span></code></a> to ‘localhost’
+or ‘127.0.0.1’ (‘host’ lines in <code class="docutils literal notranslate"><span class="pre">pg_hba.conf</span></code>).
+On Windows, you should always define <a class="reference internal" href="#std-setting-HOST"><code class="xref std std-setting docutils literal notranslate"><span class="pre">HOST</span></code></a>, as UNIX domain sockets
+are not available.</p>
+</section>
+<section id="s-name">
+<span id="s-std-setting-NAME"></span><span id="name"></span><span id="std-setting-NAME"></span><h4><code class="docutils literal notranslate"><span class="pre">NAME</span></code><a class="headerlink" href="#name" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code> (Empty string)</p>
+<p>The name of the database to use. For SQLite, it’s the full path to the database
+file. When specifying the path, always use forward slashes, even on Windows
+(e.g. <code class="docutils literal notranslate"><span class="pre">C:/homes/user/mysite/sqlite3.db</span></code>).</p>
+</section>
+<section id="s-conn-max-age">
+<span id="s-std-setting-CONN_MAX_AGE"></span><span id="conn-max-age"></span><span id="std-setting-CONN_MAX_AGE"></span><h4><code class="docutils literal notranslate"><span class="pre">CONN_MAX_AGE</span></code><a class="headerlink" href="#conn-max-age" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">0</span></code></p>
+<p>The lifetime of a database connection, as an integer of seconds. Use <code class="docutils literal notranslate"><span class="pre">0</span></code> to
+close database connections at the end of each request — Django’s historical
+behavior — and <code class="docutils literal notranslate"><span class="pre">None</span></code> for unlimited <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/databases/#persistent-database-connections"><span class="std std-ref">persistent database connections</span></a>.</p>
+</section>
+<section id="s-conn-health-checks">
+<span id="s-std-setting-CONN_HEALTH_CHECKS"></span><span id="conn-health-checks"></span><span id="std-setting-CONN_HEALTH_CHECKS"></span><h4><code class="docutils literal notranslate"><span class="pre">CONN_HEALTH_CHECKS</span></code><a class="headerlink" href="#conn-health-checks" title="Link to this heading">¶</a></h4>
+<p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>If set to <code class="docutils literal notranslate"><span class="pre">True</span></code>, existing <a class="reference internal" href="https://docs.djangoproject.com/en/5.2/ref/databases/#persistent-database-connections"><span class="std std-ref">persistent database connections</span></a> will be health</p></section></section></section></section></article></main></div></body></html>
